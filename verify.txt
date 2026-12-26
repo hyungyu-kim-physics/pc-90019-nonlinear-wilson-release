@@ -1,0 +1,9 @@
+bulk 49 identities, positive coefficients 129 min 274763776
+cap 17 identities, positive coefficients 21 min 79922503678808519904817355613534693338362248645778881/10000000000000000000000000000000000000000000000000000000000000000
+all 16 sites, 24 path orders and 576 order pairs per site passed
+06346 35 minimum comparison margin, transfer margin (rounded) 7.9399449e-06 0.00015868481
+06688 35 minimum comparison margin, transfer margin (rounded) 7.6194537e-06 0.00010303587
+0715 39 minimum comparison margin, transfer margin (rounded) 8.4332807e-06 0.00023792693
+07226 40 minimum comparison margin, transfer margin (rounded) 1.3073633e-05 0.0002070748
+073 36 minimum comparison margin, transfer margin (rounded) 7.6482173e-06 0.00072197223
+PASS

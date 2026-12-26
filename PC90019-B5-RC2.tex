@@ -1,0 +1,257 @@
+\documentclass[11pt]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=24mm,a4paper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,pdftitle={A nonlinear Wilson bound and overlap measures on the binary four-torus},pdfauthor={Hyungyu Kim}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\N}[1]{\lVert #1\rVert}
+\title{A nonlinear Wilson bound and overlap measures\\on the binary four-torus}
+\author{Hyungyu Kim\\{\small Department of Physics, KAIST}\\{\small PC-90019 $\cdot$ AI-assisted partial result}}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove a lower bound for the squared Hermitian Wilson kernel at unit mass and Wilson parameter one. For four unitary shifts the contribution of a commutator of norm $d$ decreases from $2d$ to $16d/(8+d)$. We then study the isospin-$3/2$ overlap measure on $(\mathbb Z/2)^4$. A comparison of nearby holonomies controls the gap of a noncommuting seam. For all spin structures the sufficient represented plaquette cutoff increases from $0.059$ to $0.06346$, and reaches $0.073$ when the prescribed gap floor is at least $0.75$. We give exact finite certificates for the operator estimates and the comparison intervals.
+\end{abstract}
+
+\section{Introduction and main results}
+A lower bound on the absolute spectrum of the Wilson kernel controls a local analytic question. The overlap measure also poses a global question: can one choose a consistent orientation along every loop of admitted fields? For a real spectral bundle a uniform gap alone does not settle this question. We compare the bundle with one on an explicit family of fields carrying the holonomies of four coordinate loops.
+
+Two estimates enter this comparison. The first controls the original kernel through the six commutators. The second controls a seam, a field whose curvature is concentrated at intersections of wrapping links. Bounding its represented plaquettes directly by four times the original defect loses too much once the cutoff exceeds $0.05925$ in the fixed-cap test of \cite{kim}. We instead move each holonomy towards a nearby tuple with smaller commutators. The movement need only control the spectrum pointwise. A separate continuous deformation transports the orientation.
+
+\subsection{An operator inequality}
+Let $\gamma_i$ be Hermitian Euclidean Clifford generators on $\mathbb C^4$, $\{\gamma_i,\gamma_j\}=2\delta_{ij}I$, and put $\gamma_5=\gamma_1\gamma_2\gamma_3\gamma_4$ and $\Pi_i^\pm=(I\pm\gamma_i)/2$. The four unitaries $T_i$ act on a common finite-dimensional complex Hilbert space, trivially on spin. With tensor identities suppressed, set
+\[
+ H=\gamma_5\left(3I-\sum_{i=1}^4(\Pi_i^-T_i+\Pi_i^+T_i^*)\right),
+ \qquad d_{ij}=\N{[T_i,T_j]}.
+\]
+Here $r=M_{\rm Wilson}=1$. All norms are operator norms unless a Euclidean norm is indicated. Chirality interchanges the two projections, so $H$ is Hermitian.
+\begin{theorem}[Wilson bound]\label{op}
+For every such quadruple,
+\[
+ H^2\succeq\left(1-\sum_{i<j}\frac{16d_{ij}}{8+d_{ij}}\right)I .
+\]
+\end{theorem}
+No lattice geometry, gauge group, representation or boundary condition enters Theorem~\ref{op}. Its hypotheses do fix four directions, the Clifford relations and the kernel parameters. The saving is $2d^2/(8+d)$ per pair. Thus the linear coefficient at zero is unchanged. A nonpositive right side gives no positive gap.
+
+\subsection{An application on sixteen sites}
+Let $\Lambda=(\mathbb Z/2)^4$ and let $\rho=\operatorname{Sym}^3$ be the isospin-$3/2$ representation of $SU(2)$. For a fundamental link field $U$ set
+\[
+ (T_i\psi)(x)=\eta_i^{x_i}\rho(U_i(x))\psi(x+\hat i),\qquad
+ \eta_i\in\{-1,1\},\qquad x_i\in\{0,1\}.
+\]
+Opposite positive links are separate variables. Write
+$\delta=\max_p\N{I-\rho(U_p)}$ and $g=\min|\operatorname{spec} H|$.
+Factoring out the unitary transport in one path order gives $d_{ij}$ equal to the maximum represented plaquette defect in that plane. The spin signs cancel. Let $\epsilon_*(h)$ denote the supremum of cutoffs allowing a smooth local gauge-invariant overlap measure current on every component of $\{\delta<e,\ g>h\}$ as in \cite{problem}.
+\begin{theorem}[Binary overlap measure]\label{app}
+For each row below and every spin structure, the zero current satisfies the Ward and closed-loop conditions on every such component. Thus $\epsilon_*(h)\ge e$. Use the largest applicable entry.
+\end{theorem}
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Floor $h$ & Earlier \cite{kim} & $e$ & Increase & Gain & Seam gap $G$\\
+\midrule
+$(0,1)$ & .05900 & .06346 & .00446 & 7.56\% & .15490\\
+$[.587,1)$ & .05925 & .06688 & .00763 & 12.88\% & .09810\\
+$[.71,1)$ & .05925 & .07150 & .01225 & 20.68\% & .02390\\
+$[.73,1)$ & .05925 & .07226 & .01301 & 21.96\% & .01190\\
+$[.75,1)$ & .05925 & .07300 & .01375 & 23.21\% & .00025\\
+\bottomrule
+\end{tabular}
+\end{center}
+The cutoffs and gap constants are exact. Percentages are rounded relative to the explicit sufficient cutoffs in \cite{kim}. The strict tests on the field remain in force at the displayed cutoff. The compensating central wraps $W_i=\eta_i I$ give the periodic free spectrum with gap one, so the domains are nonempty. The last column bounds a different kernel, defined below.
+
+\subsection{Comparison with earlier work}
+For a uniform defect bound $\delta$ the four-dimensional squared-gap estimates of Hern\'andez, Jansen and L\"uscher \cite{hjl} and Neuberger \cite{neu} give losses $30\delta$ and $6(2+\sqrt2)\delta$, respectively. Adams \cite{adams} discusses the mass dependence and extension to other spectral intervals. We compare only at the unit mass in our convention. For the pairwise loss, Zhang and Cui \cite{zc} give $(1+\sqrt2)d$ by grouping spin terms. The signed diagonal terms of \cite{kim} reduce this to $2d$. Theorem~\ref{op} retains that cancellation while allowing the diagonal coefficient to depend on the curvature.
+
+The orientation argument follows Chen \cite{chen} and the seam method of Zhang and Cui \cite{zc}. Their cutoff $25/512$ on this lattice was improved in \cite{kim} by averaging paths. We retain that average, its weights, the transfer constant and the real orientation construction. Our changes concern the two gaps and the holonomy estimate. In particular, the new application is not a consequence of substituting a different bulk gap into the printed fixed caps of \cite{kim}. Section~\ref{ablation} quantifies this distinction.
+
+\section{Nonlinear corner loading}
+\begin{proof}[Proof of Theorem~\ref{op}]
+Write $P_i=I-(T_i+T_i^*)/2$. Expansion of the square cancels all one-direction terms and gives
+\[
+H^2=I+\sum_{i<j}\left(\{P_i,P_j\}+
+\tfrac14\sum_{s,t=\pm1}(-st\gamma_i\gamma_j+s\gamma_i-t\gamma_j)[T_i^s,T_j^t]\right).
+\]
+Indeed $\gamma_5 H=-I+\sum_i(P_i+\gamma_i S_i)$ with $S_i=(T_i-T_i^*)/2$ and $P_i^2-2P_i=S_i^2$. The cross terms beyond $\{P_i,P_j\}$ are $\gamma_j[P_i,S_j]+\gamma_i[P_j,S_i]-\gamma_i\gamma_j[S_i,S_j]$.
+
+For lattice shifts the pair is a sum over based squares. In cyclic slots $00,10,11,01$ the Hermitian form $Q$ has $I/2$ on the diagonal, minus half the transport on sides and
+$(F+G'+(-st X Y+sX-tY)(F-G'))/4$ opposite. Here $X,Y$ are the two gamma matrices, $s,t$ point to the opposite corner and $F,G'$ transport in the two orders, $i$ first for $F$. Counting four slots per site and two faces per directed side recovers the displayed expansion, also for parallel binary edges.
+
+For a slot $(i',j')$ use $s=1-2i'$ and $t=1-2j'$. The program uses the order $00,10,01,11$, interchanging the last two rows and columns of blocks. It places $z$ on $10\to11$ and $\bar z$ on the reverse edge, with the other sides trivial.
+
+Trivialize three edges, diagonalize the fourth, and take Pauli blocks of $X,Y$. Such blocks follow by diagonalizing $X$ and pairing each positive eigenvector with its image under $Y$. For remaining phase $z$, set $u=|1-z|$ and let $B$ be slot diagonal with entries $sX+tY$. For a general pair use the four-slot square with constant directed transports $T_i,T_j$ on opposite parallel sides. Compress to the unnormalized constant vector $(\psi,\psi,\psi,\psi)$. The diagonal sum is $2I$, the side sum is $-\sum_{k=i,j}(T_k+T_k^*)$, and the four opposite blocks give exactly the remaining terms in the pair. Tree trivialization is unitary in each slot. The fourth edge differs from identity by norm $d_{ij}$, and all slot spin loadings are unaffected.
+
+Set $w(u)=1/2-u/(16+2u)$. We certify
+\[
+ Q+u(w(u)I+B/4)\succeq0.
+\]
+Compute $\det(xI+Q+u(wI+B/4))$ treating $w$ as formal. Multiply by $z^4$ and check palindromic coefficients of degree at most eight. Replace $z^j+z^{-j}$ by $R_j$ with $R_0=2$, $R_1=2-u^2$, $R_{j+1}=R_1R_j-R_{j-1}$. The result has degrees at most eight in each of $u,w$. For $u=2y/(1+y)$ put $L=16+20y$. Each monomial $a x^i u^j w^k$ contributes
+\[
+ a x^i(2y)^j(1+y)^{8-j}(L/2-2y)^k L^{8-k}
+\]
+after clearing positive denominators. The 129 nonzero coefficients are positive, with minimum $274763776$. Thus there is no positive root in $x$ for $0\le u<2$, and continuity covers $2$. Section~\ref{exact} gives a direct finite verification of the cleared polynomial, independently of the Laurent expansion.
+
+If any $d_{ij}\ge1$ the theorem follows from $H^2\succeq0$. Otherwise the loading increases in Loewner order up to $1$ since $(uw)'=1/2-u(16+u)/(2(8+u)^2)\ge1/2-17/162>\sqrt2/4$. Replace $u$ by $d_{ij}$ in the loading alone, using $B^2=2I$, and compress. The four signed $B$ terms sum to zero. The cost is $4d_{ij}w(d_{ij})$ as claimed.
+\end{proof}
+
+\paragraph{Relation to the earlier determinant.}
+Let $D_0(x,u)=\det(xI+Q+u(I/2+B/4))$ as in Appendix A of \cite{kim}. Our determinant is exactly $D_0(x-r(u),u)$, where
+\[
+ r(u)=\frac{u^2}{16+2u}=\frac{u^2}{16}-\frac{u^3}{128}+O(u^4).
+\]
+The earlier positivity test concerned $x\ge0$. The extra step is to certify positivity after this shift. To see the scale of the shift, keep the spin term $uB/4$ fixed. For a scalar subtraction $k u^2-bu^3+O(u^4)$, the coefficients in \cite{kim} give
+\[
+ D_0(-ku^2+bu^3+O(u^4),u)=(1/256-k/16)u^7+O(u^8).
+\]
+At $k=1/16$ the leading expression becomes $(b/16-1/2048)u^8+O(u^9)$. Indeed the constant, linear and quadratic coefficients of $D_0$ are $u^7(u+16)/4096$, $u^5(u+1)(u+8)/128$ and $u^4(u+3)(3u+10)/32$. Higher terms contribute $O(u^9)$. A positive semidefinite block must have nonnegative determinant, forcing $k\le1/16$ and, at equality, $b\ge1/128$. Our shift attains both limits within this fixed local test. This imposes no optimality constraint on other spin loadings or on the full Wilson kernel.
+
+\paragraph{Seam certificate.}
+A seam has identity links except for constant wraps $W_i=a_iI+i v_i\cdot\sigma$ in each direction, where $\sigma$ denotes the Pauli matrices and $a_i^2+|v_i|^2=1$. In a binary seam only the double wrap per plane is curved. Flat squares are positive. Set $U=.19$, $c=.536521$, $d=.167822$. For $u\le U$ the test $Q+U(cI+dB)\succeq0$ follows by the same Laurent recurrence with $u^2=U^2-t'$ in the phase variable only. All 21 nonzero coefficients in $(x,t')$ are positive. Each site meets one double wrap per plane with signs $s_i$ determined by its bits. The sum of six spin blocks is $3\sum s_i\gamma_i$ of norm six. Thus for represented seam commutators at most $U$ the gap is at least $D=\sqrt{1-6(c+d)U}$.
+\section{An anisotropic comparison on successive intervals}
+\begin{lemma}\label{seam}
+For every binary seam with $\max_{i,j}|v_i\times v_j|\le q=2e/3$, the gap is greater than the corresponding $G$ in the table.
+\end{lemma}
+\begin{proof}
+Suppose the four wrap matrices change by represented distances bounded by $d_i$. The resulting perturbation of $H$ has norm at most
+\[
+ \mathcal L(d)=\tfrac12\left(\sum_i d_i+\sqrt{\sum_i d_i^2}\right).
+\]
+Indeed the forward and backward contributions on a wrap give a conjugate pair in the quadratic form. Since chirality interchanges spin projections, their sum in absolute value is bounded by $d_i$ times the sum of squared plus projection at the tail and squared minus projection at the head. Each site occurs exactly once per direction. There the spin matrix is $(\sum d_i I+\sum s_i d_i\gamma_i)/2$, with signs fixed by the site. Anticommutation gives the result. All boundary signs disappear in this estimate.
+
+Fundamental chord distance is Euclidean distance on unit quaternions. For a chord $u\le .1$ the represented distance is $f(u)=3u-u^3$ by weights one and three. This function is increasing there. The fundamental commutator norm is $2|v_i\times v_j|$. Set $Q_* = .03170917$, so $f(2Q_*)<U$. It suffices to construct a comparison tuple with cross products at most $Q_*$ and $\mathcal L(d)+G<D$ by the least singular value inequality.
+
+Write $R=\max_i|v_i|$. For $R\le .225$ uniformly multiply all vectors by $a=b$ as specified below. For $.225<R\le .45$ take any longest vector as axis. On an interval $(L,T]$ containing $R$, scale the axial direction by $a$ and its orthogonal plane by $b$ with $0<b\le a\le1$. Refit each scalar to unit length preserving its sign. The exterior square norm is $ab$, so $abq<Q_*$ suffices. The first, isotropic case uses the same convention on $[0,.225]$, without choosing an axis.
+
+For $r=|v|$ and squared transverse length $z$, the squared displacement is
+\[
+ E(r,z)=(1-a)^2(r^2-z)+(1-b)^2 z+
+ \left(\sqrt{1-a^2r^2+(a^2-b^2)z}-\sqrt{1-r^2}\right)^2.
+\]
+It increases weakly with both $r^2$ and $z$ on $0\le z\le r^2<1$. The nonnegative difference of square roots increases with $z$ and its derivative in $r^2$ is nonnegative because the first radical is larger and $a^2\le1$. The linear part has nonnegative slopes. One longest vector has $z=0$. Each other vector has $z\le(q/L)^2$ by the cross product bound. In the middle intervals $q/L\le (2\cdot .073/3)/.225<.225\le T$. Thus take
+\[
+ x=f(\sqrt{E(T,0)}),\quad y=f(\sqrt{E(T,(q/L)^2)}).
+\]
+For the first interval take $y=x$. The distinction between $x$ and $y$ saves a full directional charge when the axial displacement vanishes and gives a continuous range of intermediate costs. These are pointwise estimates, including at ties.
+
+For $R>.45$ keep the scalar and axial coordinates unchanged, shrink transverse components by $b$, then normalize each quaternion. Set $p=q/.45$. The longest member stays fixed. Each normalizer is at least $\sqrt{1-(1-b^2)p^2}$, so require $bq<Q_*(1-(1-b^2)p^2)$. For transverse length $w\le p$, the change of angle is $\arctan u-\arctan(bu)$ with $u=w/\sqrt{1-w^2}$. It increases since $bu^2<1$. Thus $x=0$ and
+\[
+ y=f\left(\sqrt{2-2(1-(1-b)p^2)/\sqrt{1-(1-b^2)p^2}}\right).
+\]
+This includes pure imaginary quaternions.
+
+\paragraph{Finite rational certificate.}
+In table order, \texttt{cover.txt} gives 35, 35, 39, 40 and 36 consecutive triples $(T,a,b)$, resetting the lower endpoint to zero for each row and taking the preceding $T$ otherwise. The last triple has $T=a=1$ and uses the normalized construction. For every interval the exact test is
+\[
+ 2(D-G)>x+3y+\sqrt{x^2+3y^2}.
+\]
+The cap tests above and chord bounds below $.1$ hold on every interval. The included verifier uses the equivalent dot product
+\[
+ a(T^2-z)+bz+\sqrt{(1-T^2)(1-a^2(T^2-z)-b^2z)}
+\]
+for the refitted quaternions at the upper endpoint. Subtract twice its lower bound from two to bound the squared chord above. In the normalized case use an upper bound for the positive denominator in the dot product. Every square root is bracketed by rounding down to a multiple of $10^{-22}$ with integer square root and adding one unit for the upper bound. The lower bound for $D$ and upper bounds for all costs leave a positive margin on every closed upper endpoint.
+\end{proof}
+
+\section{Transfer to all fields}
+Sections 4 and 5 prove Theorem~\ref{app}. Let $A$ be the original kernel and $B_0$ the seam kernel with wraps $W_i=U_i(0)U_i(\hat i)$, containing no spin sign. The signs $\eta_i$ in the shifts are unchanged. A fundamental plaquette angle $\theta\in[0,\pi]$ first satisfies $\theta\le 2\arcsin(e/2)$ by weight one. Hence $3\theta<\pi$, and weight three implies $\theta\le(2/3)\arcsin(e/2)$. Interchanging the two length-two loops takes four adjacent swaps. Their commutator is a product of four conjugated plaquettes or inverses. The bi-invariant spherical distance to identity is at most $4\theta_{\max}$. Since its half-angle sine is $|v_i\times v_j|$, we obtain
+\[
+ |v_i\times v_j|\le\sin((4/3)\arcsin(e/2))\le 2e/3
+\]
+by decrease of $\sin t/t$ and monotonicity of sine in this range. The lemma therefore applies.
+
+We recall the binary intertwiner from \cite{kim}. For each $x$, take positive coordinate paths from $0$ to $x$, ordered by a permutation $\pi$ of the four axes. The ordered link product maps the fiber at $x$ to the fiber at $0$. Write $G_\pi$ for the resulting block diagonal operator and $M$ for its average over the 24 permutations. The second moments of the relative inversion count on $k$ occupied bits are $0,0,1/2,19/6,67/6$. Each adjacent interchange costs at most $\delta$. The variance identity for two independent orders yields $\sigma_{\min}(M)^2\ge1-67\delta^2/12$.
+Explicitly, for each vector $\xi$,
+\[
+ \|M\xi\|^2=\|\xi\|^2-\tfrac12\mathbb E_{\pi,\tau}\|(G_\pi-G_\tau)\xi\|^2.
+\]
+These paths have no wraps. Write $k=\sum_i x_i$. On link $(x,i)$ the appended step crosses later occupied bits and, on a wrap, the double step crosses earlier occupied bits. Averaging gives cost $\delta w$ with $w=(k-x_i)(1+2x_i)/2$. In the Hermitian dilation of $B_0M-MA$, factor each summand as $(B_0-G_\pi A G_\pi^*)G_\pi$. More explicitly, with $\Delta_\pi=B_0-G_\pi A G_\pi^*$ the summand in the dilation is
+\[
+ \begin{pmatrix}0&\Delta_\pi G_\pi\\G_\pi^*\Delta_\pi&0\end{pmatrix}
+ =\operatorname{diag}(I,G_\pi)^*
+ \begin{pmatrix}0&\Delta_\pi\\\Delta_\pi&0\end{pmatrix}
+ \operatorname{diag}(I,G_\pi).
+\]
+The middle is unitarily equivalent to $\Delta_\pi\oplus(-\Delta_\pi)$ by the sum and difference transform. For a link error $E$ the block $-\gamma_5\Pi_i^- E$ and its adjoint cost at most
+$\|E\|(r\|\Pi_i^+\xi_x\|^2+r^{-1}\|\Pi_i^-\xi_{x+\hat i}\|^2)$.
+These site charges are identical on both copies and commute with the final color transport. Average the charges after the estimate, keeping $r$ fixed for each link. A directed edge in either copy therefore charges $a=wr$ at its tail and $b'=w/r$ at its head by weighted Young inequality, in units of $\delta$, with opposite spin projections. For $x_i=0$ and $k=1,2,3$ take $10^8r=414789228,267109309,229474108$, respectively. For $x_i=1$ and $k=2,3,4$ use $40336266,59754737,70072510$. Other costs vanish. At each site form vectors $a,b'$ of outgoing and incoming charges. The spin norm is
+$(\sum_i(a_i+b'_i)+|a-b'|)/2<10.113458=C$ by the 16 rational tests. Hence $\N{B_0M-MA}\le C\delta$.
+
+Take $A_* = .4944,.587,.71,.73,.75$ respectively from the bulk bound or gap floor. The first row uses $1-96e/(8+e)>.4944^2$. The five exact comparisons are
+\[
+ (Ce)^2<(1-67e^2/12)(A_*+G)^2 .
+\]
+Here $P^\pm_K$ denotes the spectral projection of $K$ onto the indicated sign, and $K_\pm$ its restriction. For $X=P^-_{B_0}MP^+_A$ integrate the derivative of $e^{tB_{0,-}}Xe^{-tA_+}$ on $[0,\infty)$. This gives $\N X\le C\delta/(g_A+g_{B_0})<\sigma_{\min}(M)$. Negating the kernels proves the other cross estimate. Indeed $B_{0,-}X-XA_+$ is a compression of the intertwining error, and the exponential norms give the integrable majorant $C\delta\exp[-t(g_A+g_{B_0})]$. Thus a nonzero vector cannot map entirely to the opposite sign space. Both same-sign maps are injective, hence bijective by total dimension. The maps vary continuously and transform under site gauges by the common action at the origin on the seam side and the original action on the source.
+
+\section{Orientation without a branch choice}
+For completeness use a continuous deformation distinct from the pointwise comparison. Put $b_0=\max|v_i|$. For $b_0>2/3$, the leading line of $\sum v_i v_i^T$ is simple since the trace transverse to a longest vector is at most $3(3q/2)^2<4/9$. Multiply the orthogonal projector onto this line by a continuous ramp from zero at $2/3$ to one at $.7$, constant outside, and use zero below $2/3$. Call the result $F$. Apply $(1-t)I+tF$ to all vectors, retaining scalars and normalizing, $0\le t\le1$. Below $.7$ squared vector lengths are at most $.49$. Above that point each squared transverse length is bounded by the sum of the smaller eigenvalues, at most $3(3q/2)^2<1/2$. Thus the product of two normalizers (pre-normalization lengths) is at least $1-t+t^2/2$, whereas the exterior square norm is at most $1-t$. Indeed the squared loss is at most $(2t-t^2)/2$ per vector by the stated bounds, and at most one singular value of the linear transformation exceeds $1-t$. The same $q$ bound holds throughout. At $t=1$ all surviving vectors belong to a common line or vanish. Lemma~\ref{seam} ensures invertibility throughout. The construction is equivariant under simultaneous conjugation, which acts by rotations on the $v_i$.
+
+Use the orthonormal symmetric tensor basis induced by the standard doublet basis in color space. In a Clifford basis with $\gamma_2,\gamma_4$ imaginary and the other two real, $(\gamma_2\gamma_4\otimes\rho(i\sigma_2))$ followed by conjugation is a real structure commuting with the kernels, path maps and gauge actions. The spin and color antilinear factors each square to $-I$, so their tensor real structure squares to $I$. The spin factor compensates the two imaginary generators and the color factor is induced from the invariant quaternionic structure of the fundamental doublet. Denote this real structure by $\Theta$. The maps $P^\pm_{B_0}MP^\pm_A$ intertwine the real structures because every path product and both spectral projections do. Their inverses therefore restrict to the fixed real spaces.
+
+At commuting tuples choose an oriented axis. In weights $1,3$ the positive space has complex dimension $4V$ for $V=16$ sites, since each joint phase block is traceless with square $1+2\sum_{i<j}(1-\cos p_i)(1-\cos p_j)$. If $W$ denotes this positive spectral subspace in the two positive weights, then $\Theta W$ is its negative-weight partner. The real-linear map $w\mapsto w+\Theta w$ identifies the underlying real space of $W$ with the fixed real part of $W\oplus\Theta W$. Give it the complex orientation of $W$. Reversing the axis changes orientation by $(-1)^{4V}=1$. At central tuples all axes agree by connectedness. Indeed the weight projectors depend continuously on the oriented axis and the spectral projector varies continuously even at coincident eigenvalues because of the gap. The resulting section of the orientation double cover is constant on the fibers of the compact parametrization by $S^2\times(S^1)^4$. Its target base is Hausdorff, so the section descends continuously.
+
+Apply homotopy lifting for this double cover, starting at the commuting end and reversing the deformation. Pull the resulting orientation back using the real same-sign isomorphism. A site gauge transformation is joined to the identity in $SU(2)^{16}$, and its orbit stays in the admitted domain. The sign of the transported orientation is continuous along that path and starts at $+1$. This includes transformations fixing the field.
+
+Smooth local oriented orthonormal real frames now define a unit determinant section. Their transitions have determinant one, and the frame connection has trace zero. With $P=P_A^+$, the overlap chiral projector in the convention $\widehat\gamma_5=-\operatorname{sign}A$, each infinitesimal site generator $X$ is real skew-symmetric in a $\Theta$-real orthonormal basis. The Ward term vanishes since
+\[
+ \operatorname{Tr}(PX)=\operatorname{Tr}((PX)^T)=-\operatorname{Tr}(XP)=0.
+\] Kato transport generated by $[\dot P,P]$ preserves real orientation, so its return $\mathcal Q$ along every piecewise smooth loop satisfies $\det(I-P+P\mathcal Q)=1$, the exponential of the zero integral. All locality prefactors and derivatives vanish for every fixed decay exponent. The deformation need only stay invertible, not above the prescribed floor.
+
+\section{Exact arithmetic certificates}\label{exact}
+The program \texttt{verify.py} takes only \texttt{cover.txt} as external data. It reconstructs the two positivity polynomials by Newton identities on numeric matrices over the Gaussian rationals. To see why this finite test is conclusive, use the following degree bounds.
+\begin{enumerate}
+\item Bulk. Set $z=((1+it)/(1-it))^2$, $u=4t/(1+t^2)$ and $y=2t/(1-t)^2$. Every loaded entry has common denominator $(1+t^2)^2(2+2t^2+t)$ up to constants, with numerator degree at most six. Fit the cleared coefficients in $y$ of degree at most 16 at 17 points, then check all 49 points $t=j/53$, $0\le j\le48$. After undoing the clearing factor $[(1+y)(16+20y)]^8$, the candidate has the same denominator to the eighth power and numerator degree at most 48 in $t$. Equality at all 49 points is a polynomial identity. The interval $0\le t<1$ covers $0\le u<2$.
+\item Cap. Use $z=(1+it)/(1-it)$, so $t'=U^2-4t^2/(1+t^2)$. Fit degree four in $t'$ at five points and check 17 points $t=j/53$ starting at zero. Multiplication by $(1+t^2)^8$ gives degree at most 16 on both sides. In both tests phase conjugation leaves the determinant unchanged in the real two-dimensional block for the pair $X,Y$.
+\end{enumerate}
+The verifier also moves each appended path to its target by adjacent swaps, enumerates both orders in the variance identity, and checks all site inequalities. The margins are rounded only when printed. These tests certify finite calculations. The bundle and analytic arguments are given above.
+
+\section{What changes the certified cutoffs?}\label{ablation}
+Define the comparison and transfer margins by
+\[
+ m_1=D-G-\mathcal L(x,y,y,y),\qquad
+ m_2=(A_*+G)\sqrt{1-67e^2/12}-Ce .
+\]
+The first is minimized over the indicated intervals. The last two columns below are conservative lower bounds on failures of separate tests, defined after the table.
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$e$ & $10^6m_1>$ & $10^6m_2>$ & $10^6$ cap excess $>$ & isotropic deficit $>$\\
+\midrule
+.06346 &7.93&158&317&.2540\\
+.06688 &7.61&103&317&.2877\\
+.07150 &8.43&237&317&.3250\\
+.07226 &13.07&207&317&.3303\\
+.07300 &7.64&721&317&.3352\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Bulk estimate.}
+Keep $G=.1549$ and replace the first bulk input by $\sqrt{1-12e}$ from \cite{kim}. At $e=.06346$ the resulting $m_2$ is below $-.00582$. The left side of the transfer test increases and the right side decreases with $e$. Rational bisection puts the crossing in $(.06320040099,.06320040101)$. Thus the improved bulk estimate supplies about $.000260$ of additional cutoff in this fixed comparison. The four higher rows use the prescribed floor directly.
+
+\paragraph{Holonomy estimate.}
+In the earlier rectangular argument \cite{zc,kim}, the derivative bound on $\arcsin$ gives a factor $1.01$ in the cross-product estimate. The same derivative bound holds up to $.073$ since $(1-(.073/2)^2)^{-1/2}<1.01$. This extends the rectangular estimate for comparison, without imposing its loss on the earlier binary argument. Using $1.01q$ instead of $q$ in each first interval gives cap excess $1.01a bq-Q_*>0$. This tests the specific witnesses. It does not rule out retuning the contraction.
+
+\paragraph{Directional comparison.}
+For an isotropic refit through $R=.45$, the same sufficient cap test forces $a=b\le\sqrt{Q_*/q}$. At the upper endpoint the fundamental chord of a longest vector is at least $u_0=.45(1-\sqrt{Q_*/q})$. It is below one even for full contraction, and $3u-u^3$ increases and gives the represented distance on $[0,1]$. Charging this uniform worst-case displacement to four directions costs at least $3f(u_0)$. The reported deficit is $3f(u_0)+G-D$. This comparison tests the uniform four-direction estimate, not every possible isotropic argument.
+
+\paragraph{Scope.}
+The fixed-cap tests in \cite{kim} require $4e\le .237$, while our first row has $4e=.25384$. Our tests with the last witnesses frozen also fail at $.0731$ in both the first cap inequality and the transfer inequality. Neither failure gives an upper bound on $\epsilon_*$. The three comparisons isolate individual steps and cannot be added as independent gains. The sharp threshold, its endpoint behavior and improvements for other periods remain open. The odd-index obstruction \cite{ma} is unaffected.
+
+\clearpage
+\section*{Computation and provenance}
+The accompanying \texttt{verify.py} checks the finite certificates in Sections 2--4 and 6. It also compares all nine coefficients of the shifted polynomial with Appendix A of \cite{kim} at each of the 49 bulk parameters. The local expansion in Section 2 and the comparisons in Section~\ref{ablation} use \texttt{compare.py}. The continuous arguments remain analytic. Hyungyu Kim set the research target and requested adversarial verification. AI systems developed the derivations, wrote the text and programs, and performed the numerical and exact checks. The second implementation shares the rational witnesses. Selected discovery records and their omissions are documented in \texttt{trace/README.md}. No external expert verification or priority claim is implied.
+
+\begin{thebibliography}{99}
+\bibitem{problem} Physics Commons, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/11}{PC-90019, problem statement}.
+\bibitem{kim} H. Kim, \href{https://github.com/hyungyu-kim-physics/pc-90019-wilson-overlap-release/blob/31044efa4c9deb4008e47c667c4e01c141e514df/submission/PC-90019-Final-Technical-Note.tex}{Signed Spin Cancellation for Wilson Kernels and Admissibility of Overlap Weyl Measures}, Physics Commons \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6451}{\#6451}, Sections 2--5.
+\bibitem{hjl} P. Hern\'andez, K. Jansen and M. L\"uscher, \href{https://arxiv.org/abs/hep-lat/9808010}{Locality properties of Neuberger's lattice Dirac operator}, Appendix C.
+\bibitem{neu} H. Neuberger, \href{https://arxiv.org/abs/hep-lat/9911004}{Bounds on the Wilson Dirac operator}, pp.\ 10--12.
+\bibitem{adams} D. H. Adams, \href{https://arxiv.org/abs/hep-lat/9907005}{General bounds on the Wilson-Dirac operator}, Section 2.
+\bibitem{zc} X. Zhang and Z. Cui, \href{https://github.com/DelicateNorman/pc-90019/blob/e70d0e79fe5993f780572ab0c91b203864265230/proof.md}{A larger domain for the isospin-$3/2$ overlap measure}, Physics Commons \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/1659}{\#1659}.
+\bibitem{chen} B. Chen, \href{https://github.com/bochencs/pc90019-su2-overlap-obstruction/blob/cb37beade191fee8a49ef74b9c9147abcb94998f/Proof.md}{Odd overlap index on a two-site-per-axis torus}, Physics Commons \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/767}{\#767}.
+\bibitem{ma} Y. Ma, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/5323}{A certified odd-index field with plaquette defect below 0.787293 on the $2^4$ torus}, Physics Commons \#5323.
+\end{thebibliography}
+\end{document}

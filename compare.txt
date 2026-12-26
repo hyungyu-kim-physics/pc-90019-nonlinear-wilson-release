@@ -1,0 +1,9 @@
+old bulk, same G: crossing bracket 3474478788884279/54975581388800000 868619697221113/13743895347200000
+old transfer margin upper -0.0058287040
+.06346 relative 7.56% cap excess at 1.01q 0.000317085 isotropic deficit lower 0.2540850
+.06688 relative 12.88% cap excess at 1.01q 0.000317091 isotropic deficit lower 0.2877198
+.0715 relative 20.68% cap excess at 1.01q 0.000317092 isotropic deficit lower 0.3250448
+.07226 relative 21.96% cap excess at 1.01q 0.000317090 isotropic deficit lower 0.3303390
+.073 relative 23.21% cap excess at 1.01q 0.000317091 isotropic deficit lower 0.3352625
+Frozen .0731 fails the first cap and transfer tests.
+Fixed spin loading: scalar subtraction has quadratic coefficient at most 1/16.
